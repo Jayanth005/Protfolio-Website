@@ -36,10 +36,14 @@ export const Hero: React.FC = () => {
                                 View My Work
                                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                             </a>
-                            <button className="btn-secondary flex items-center gap-2 group">
+                            <a
+                                href="/resume/Jayanth_P_Resume.pdf"
+                                download="Jayanth_P_Resume.pdf"
+                                className="btn-secondary flex items-center gap-2 group"
+                            >
                                 <Download size={18} className="group-hover:-translate-y-1 transition-transform" />
                                 Resume
-                            </button>
+                            </a>
                         </div>
                     </motion.div>
 
